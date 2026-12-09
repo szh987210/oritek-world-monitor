@@ -3,152 +3,152 @@
     "NVDA": {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": 130.87,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 129.86,
+      "change": -1.01,
+      "changePercent": -0.77,
+      "volume": 232106468,
       "marketCap": "3.2T",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "INTC": {
       "symbol": "INTC",
       "name": "英特尔",
-      "price": 55.64,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 55.35,
+      "change": -0.29,
+      "changePercent": -0.52,
+      "volume": 67530096,
       "marketCap": "110B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "QCOM": {
       "symbol": "QCOM",
       "name": "高通",
-      "price": 155.93,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 156.7,
+      "change": 0.77,
+      "changePercent": 0.49,
+      "volume": 6423669,
       "marketCap": "210B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "AMD": {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 428.69,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 418.96,
+      "change": -9.73,
+      "changePercent": -2.27,
+      "volume": 19777782,
       "marketCap": "220B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "MSFT": {
       "symbol": "MSFT",
       "name": "微软",
-      "price": 458.57,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 476.88,
+      "change": 18.31,
+      "changePercent": 3.99,
+      "volume": 27312768,
       "marketCap": "3.0T",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "GOOGL": {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": 283.98,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 280.06,
+      "change": -3.92,
+      "changePercent": -1.38,
+      "volume": 18635257,
       "marketCap": "2.2T",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "TSLA": {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": 368.12,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 364.7,
+      "change": -3.42,
+      "changePercent": -0.93,
+      "volume": 41196741,
       "marketCap": "790B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "TSM": {
       "symbol": "TSM",
       "name": "台积电",
-      "price": 340.8,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 337.64,
+      "change": -3.16,
+      "changePercent": -0.93,
+      "volume": 13453389,
       "marketCap": "900B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "MU": {
       "symbol": "MU",
       "name": "美光科技",
-      "price": 678.12,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 665.15,
+      "change": -12.97,
+      "changePercent": -1.91,
+      "volume": 25311873,
       "marketCap": "110B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "AVGO": {
       "symbol": "AVGO",
       "name": "博通",
-      "price": 310.22,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 312.04,
+      "change": 1.82,
+      "changePercent": 0.59,
+      "volume": 24121172,
       "marketCap": "850B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "ASML": {
       "symbol": "ASML",
       "name": "阿斯麦",
-      "price": 1333.57,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 1329.57,
+      "change": -4,
+      "changePercent": -0.3,
+      "volume": 1358666,
       "marketCap": "380B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "AMAT": {
       "symbol": "AMAT",
       "name": "应用材料",
-      "price": 312.06,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 316.38,
+      "change": 4.32,
+      "changePercent": 1.38,
+      "volume": 5031104,
       "marketCap": "170B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "LRCX": {
       "symbol": "LRCX",
       "name": "泛林集团",
-      "price": 190.42,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 188.965,
+      "change": -1.455,
+      "changePercent": -0.76,
+      "volume": 8870651,
       "marketCap": "110B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "KLAC": {
       "symbol": "KLAC",
       "name": "科磊",
-      "price": 140.18,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 139.71,
+      "change": -0.47,
+      "changePercent": -0.34,
+      "volume": 7816063,
       "marketCap": "100B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "MRVL": {
       "symbol": "MRVL",
       "name": "迈威尔",
-      "price": 146.71,
-      "change": 0,
-      "changePercent": 0,
-      "volume": 0,
+      "price": 146.79,
+      "change": 0.08,
+      "changePercent": 0.05,
+      "volume": 16854456,
       "marketCap": "79B",
-      "timestamp": "2026-12-08T14:11:52.280Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "09868.HK": {
       "symbol": "09868.HK",
@@ -158,7 +158,7 @@
       "changePercent": -0.993,
       "volume": 0,
       "marketCap": "1174亿港元",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "09888.HK": {
       "symbol": "09888.HK",
@@ -168,7 +168,7 @@
       "changePercent": -0.88,
       "volume": 0,
       "marketCap": "3697亿港元",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "00020.HK": {
       "symbol": "00020.HK",
@@ -178,7 +178,7 @@
       "changePercent": 3.571,
       "volume": 0,
       "marketCap": "785亿港元",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "09866.HK": {
       "symbol": "09866.HK",
@@ -188,7 +188,7 @@
       "changePercent": -2.616,
       "volume": 0,
       "marketCap": "820亿港元",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "02015.HK": {
       "symbol": "02015.HK",
@@ -198,7 +198,7 @@
       "changePercent": -2.92,
       "volume": 0,
       "marketCap": "1550亿港元",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "09660.HK": {
       "symbol": "09660.HK",
@@ -208,7 +208,7 @@
       "changePercent": 0.776,
       "volume": 0,
       "marketCap": "915亿港元",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "688981.SH": {
       "symbol": "688981.SH",
@@ -218,7 +218,7 @@
       "changePercent": 1.27,
       "volume": 36927875,
       "marketCap": "9537亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "603501.SH": {
       "symbol": "603501.SH",
@@ -228,7 +228,7 @@
       "changePercent": -2.38,
       "volume": 33206502,
       "marketCap": "1280亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "002049.SZ": {
       "symbol": "002049.SZ",
@@ -238,7 +238,7 @@
       "changePercent": 3.18,
       "volume": 18989248,
       "marketCap": "550亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "300782.SZ": {
       "symbol": "300782.SZ",
@@ -248,7 +248,7 @@
       "changePercent": 6.89,
       "volume": 11778413,
       "marketCap": "420亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "688012.SH": {
       "symbol": "688012.SH",
@@ -258,7 +258,7 @@
       "changePercent": -0.36,
       "volume": 24861274,
       "marketCap": "1150亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "688396.SH": {
       "symbol": "688396.SH",
@@ -268,7 +268,7 @@
       "changePercent": 5.44,
       "volume": 17515942,
       "marketCap": "640亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "603893.SH": {
       "symbol": "603893.SH",
@@ -278,7 +278,7 @@
       "changePercent": 10,
       "volume": 17172315,
       "marketCap": "520亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "688608.SH": {
       "symbol": "688608.SH",
@@ -288,7 +288,7 @@
       "changePercent": 9.29,
       "volume": 8491005,
       "marketCap": "200亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "300223.SZ": {
       "symbol": "300223.SZ",
@@ -298,7 +298,7 @@
       "changePercent": 5.29,
       "volume": 27841821,
       "marketCap": "350亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     "688595.SH": {
       "symbol": "688595.SH",
@@ -308,17 +308,17 @@
       "changePercent": 6.34,
       "volume": 3399549,
       "marketCap": "50亿",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     }
   },
   "indices": [
     {
       "name": "费城半导体",
-      "value": 4856.32,
-      "change": 0,
-      "changePercent": 0,
+      "value": 4849.9,
+      "change": -1.54,
+      "changePercent": -0.44,
       "icon": "🔷",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     {
       "name": "中证半导体",
@@ -326,42 +326,42 @@
       "change": 5,
       "changePercent": 4.5,
       "icon": "💎",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     {
       "name": "智能汽车",
-      "value": 2882.47,
-      "change": -1.07,
-      "changePercent": -1.15,
+      "value": 2880.85,
+      "change": -1.24,
+      "changePercent": -1.34,
       "icon": "🚗",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     {
       "name": "机器人指数",
-      "value": 2156.89,
-      "change": 0,
-      "changePercent": 0,
+      "value": 2156.06,
+      "change": -0.42,
+      "changePercent": -0.13,
       "icon": "🤖",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     {
       "name": "AI算力指数",
-      "value": 4521.89,
-      "change": 0,
-      "changePercent": 0,
+      "value": 4516.46,
+      "change": -1.34,
+      "changePercent": -0.4,
       "icon": "🧠",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     },
     {
       "name": "新能源指数",
-      "value": 1847.23,
-      "change": -1.89,
-      "changePercent": -1.63,
+      "value": 1845.94,
+      "change": -2.15,
+      "changePercent": -1.86,
       "icon": "⚡",
-      "timestamp": "2026-12-08T14:11:52.281Z"
+      "timestamp": "2026-12-09T00:50:52.861Z"
     }
   ],
-  "lastUpdate": "2026-12-08T14:11:52.281Z",
+  "lastUpdate": "2026-12-09T00:50:52.861Z",
   "fetchedCount": 31,
   "totalCount": 31
 }
