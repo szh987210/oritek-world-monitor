@@ -11,8 +11,13 @@ const RssParser = require('rss-parser');
 const fs = require('fs');
 const path = require('path');
 
+// 超时分层：单源下载体感 10s，但部分大 feed（如 geekpark ~620KB）需更久。
+// 主解析超时 20s > 降级 fetch 15s，避免大源被误判 aborted。
+const PARSE_TIMEOUT = 20000;
+const FETCH_TIMEOUT = 15000;
+const FEED_TIMEOUT = 25000; // 单源整体硬上限，需 > PARSE_TIMEOUT 留出降级余量
 const parser = new RssParser({
-  timeout: 10000,
+  timeout: PARSE_TIMEOUT,
   headers: {
     'User-Agent': 'Mozilla/5.0 (compatible; OritekMonitor/1.0)',
   },
@@ -20,7 +25,7 @@ const parser = new RssParser({
 
 // ─── 源分类映射 ───
 const SOURCE_CATEGORY = {
-  '36kr.com': 'ai-tech',
+  // '36kr.com': 'ai-tech', // 已移除：/feed 现返回 HTML 反爬页，连续失败824次（2026-12）
   'qbitai.com': 'ai-tech',
   'leiphone.com': 'ai-tech',
   'tmtpost.com': 'ai-tech',
@@ -62,7 +67,7 @@ function getCategory(url) {
 }
 
 const FEED_URLS = [
-  'https://36kr.com/feed',
+  // 'https://36kr.com/feed', // 已移除：现返回 HTML 反爬页（"Feed not recognized as RSS"），连续失败824次
   'https://www.qbitai.com/rss',
   'https://www.leiphone.com/feed',
   'https://www.tmtpost.com/rss.xml',
@@ -94,6 +99,29 @@ const FEED_URLS = [
   'https://www.nippon.com/en/feed/',
 ];
 
+// ─── 源唯一标识映射 ───
+// 多个 URL 可能共用同一 hostname（如 BBC world/technology 均为 feeds.bbci.co.uk），
+// 若直接用 hostname 做健康记录的 key 会互相覆盖，导致 summary.total 与实际条数不符。
+// 这里为每个 URL 生成稳定且唯一的 key：首个用纯 hostname，重复者追加 path 末段区分。
+function buildSourceKeys(urls) {
+  const counts = {};
+  const map = {};
+  for (const url of urls) {
+    let host;
+    try { host = new URL(url).hostname.replace('www.', ''); } catch { host = url; }
+    counts[host] = (counts[host] || 0) + 1;
+    if (counts[host] === 1) {
+      map[url] = host;
+    } else {
+      let seg = '';
+      try { seg = new URL(url).pathname.split('/').filter(Boolean).slice(-2).join('-'); } catch {}
+      map[url] = `${host}#${seg || counts[host]}`;
+    }
+  }
+  return map;
+}
+const SOURCE_KEY = buildSourceKeys(FEED_URLS);
+
 // ─── 健康状态判定阈值 ───
 const DEGRADED_THRESHOLD = 3;  // 连续失败3次 → degraded
 const DEAD_THRESHOLD = 6;      // 连续失败6次 → dead
@@ -124,7 +152,7 @@ function loadJSON(filePath, fallback = null) {
 /**
  * 带超时的 fetch
  */
-async function fetchWithTimeout(url, timeout = 10000) {
+async function fetchWithTimeout(url, timeout = FETCH_TIMEOUT) {
   const controller = new AbortController();
   const id = setTimeout(() => controller.abort(), timeout);
   try {
@@ -194,8 +222,6 @@ function loadPreviousFeeds() {
 
 // ─── 抓取单个源（返回 { items, latencyMs, error }）─── // #18: 添加15s整体超时，防止 rss-parser 卡死慢源
 async function fetchFeed(url, category) {
-  const FEED_TIMEOUT = 15000;
-
   const buildItem = (item, feed) => ({
     title: item.title || '',
     link: item.link || item.guid || '',
@@ -216,7 +242,7 @@ async function fetchFeed(url, category) {
       // 降级：直接 fetch XML 再 parse
       try {
         const t0 = Date.now();
-        const xmlText = await fetchWithTimeout(url, 8000).then(r => r.text());
+        const xmlText = await fetchWithTimeout(url, FETCH_TIMEOUT).then(r => r.text());
         const feed = await parser.parseString(xmlText);
         const latency = Date.now() - t0;
         const items = feed.items.map(item => buildItem(item, feed));
@@ -257,9 +283,7 @@ async function main() {
 
     for (let j = 0; j < results.length; j++) {
       const url = batch[j];
-      const sourceName = (() => {
-        try { return new URL(url).hostname.replace('www.', ''); } catch { return url; }
-      })();
+      const sourceName = SOURCE_KEY[url];
       const category = getCategory(url);
       const prev = prevHealth[sourceName] || { consecutive_failures: 0, total_attempts: 0, total_successes: 0, avg_latency_ms: 0, avg_items: 0 };
 
@@ -375,7 +399,9 @@ async function main() {
   console.log(`[fetch-rss] ✅ feeds.json: ${finalItems.length}条 (本次新增${latest.length}, 合并历史${finalItems.length - latest.length})`);
 
   // ─── 写入 health.json ───
-  const healthSummary = { total: FEED_URLS.length, healthy: 0, degraded: 0, dead: 0 };
+  // 用实际健康记录条数作为 total（修复同源覆盖导致的 total/sources 不一致）
+  const actualCount = Object.keys(healthRecords).length;
+  const healthSummary = { total: actualCount, healthy: 0, degraded: 0, dead: 0 };
   for (const rec of Object.values(healthRecords)) {
     if (rec.status === 'ok') healthSummary.healthy++;
     else if (rec.status === 'degraded') healthSummary.degraded++;

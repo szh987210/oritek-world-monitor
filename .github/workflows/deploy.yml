@@ -12,7 +12,10 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  # 不能 cancel-in-progress：fetch-rss 每15分钟向 main 提交一次数据，
+  # 若部署被反复取消，gh-pages 分支将长时间停留在旧快照（2026-07 事故根因）。
+  # 改为排队串行，保证每次部署都能完成；数据文件很小，重复部署成本可接受。
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -42,6 +45,9 @@ jobs:
           cp data/feeds.json dist/data/feeds.json 2>/dev/null || echo "feeds.json not yet available, will be fetched by fetch-rss workflow"
           cp data/health.json dist/data/health.json 2>/dev/null || true
           cp data/status.json dist/data/status.json 2>/dev/null || true
+          echo "=== Deployed data freshness ==="
+          node -e "try{const s=require('./data/status.json');console.log('status.json lastUpdate:',s.lastUpdate)}catch(e){console.log('status.json unavailable')}" || true
+          node -e "try{const h=require('./data/health.json');console.log('health.json timestamp:',h.timestamp,'status:',h.status)}catch(e){console.log('health.json unavailable')}" || true
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
