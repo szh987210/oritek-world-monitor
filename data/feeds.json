@@ -1,17 +1,801 @@
 [
   {
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "pubDate": "Mon, 21 Dec 2026 15:54:41 GMT",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "pubDate": "Mon, 21 Dec 2026 22:52:24 GMT",
     "source": "BBC News",
     "category": "international"
   },
   {
-    "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "pubDate": "Mon, 21 Dec 2026 22:46:57 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "Security Council picks top official Pollard as interim UN chief",
+    "link": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+    "description": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+    "pubDate": "Mon, 21 Dec 2026 22:46:40 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "pubDate": "Mon, 21 Dec 2026 22:44:35 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "TekSiC closes SEK11m follow-on investment, after SEK16m first round",
+    "link": "https://www.semiconductor-today.com/news_items/2026/dec/teksic-211226.shtml",
+    "description": "Adding to adds to its SEK16m first-round funding (led by Turbine Capital and closed in July), TekSiC AB of Linköping, Sweden — which develops and manufactures systems and processes for silicon carbide (SiC) crystal growth, as well as semi-insulating SiC wafers — has completed a follow-on investment ",
+    "pubDate": "Mon, 21 Dec 2026 22:42:52 GMT",
+    "source": "lSemiconductor Today News",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "description": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vot",
+    "pubDate": "2026-12-21T22:37:01.000Z",
+    "source": "The Verge",
+    "category": "ai-tech"
+  },
+  {
+    "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+    "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+    "description": "A clever workaround strips AI summaries while preserving useful search tools.",
+    "pubDate": "Mon, 21 Dec 2026 22:11:56 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+    "description": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+    "pubDate": "Mon, 21 Dec 2026 22:07:32 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "description": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+    "pubDate": "Mon, 21 Dec 2026 21:55:59 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "description": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "pubDate": "Mon, 21 Dec 2026 21:52:38 +0000",
+    "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
+    "link": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/",
+    "description": "Kia is taking its electric hatch to the dark side with two new blacked-out EV4 variants that turn up the attitude.\nmore…",
+    "pubDate": "Mon, 21 Dec 2026 21:52:36 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+    "link": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+    "description": "Two teenagers who were detained last month over an alleged plot to target politicians \"could have acted in the near future\", the national anti-terrorism prosecutor said on Monday. The hard-left France Unbowed party and far-right National Rally both regretted that authorities had failed to notify the",
+    "pubDate": "Mon, 21 Dec 2026 21:46:20 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+    "link": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+    "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+    "pubDate": "Mon, 21 Dec 2026 21:46:02 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+    "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "description": "Developers are turning free data export into shareable cards.",
+    "pubDate": "Mon, 21 Dec 2026 21:44:38 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux ",
+    "pubDate": "2026-12-21T21:42:20.000Z",
+    "source": "The Verge",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Famine threatens South Sudan as millions face worsening hunger",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "description": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+    "pubDate": "Mon, 21 Dec 2026 21:41:29 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+    "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+    "pubDate": "Mon, 21 Dec 2026 21:41:00 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+    "description": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+    "pubDate": "Mon, 21 Dec 2026 21:37:11 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+    "description": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Produc",
+    "pubDate": "Mon, 21 Dec 2026 21:31:09 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+    "link": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+    "description": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+    "pubDate": "Mon, 21 Dec 2026 21:31:05 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Manchester United go rock bottom of the Premier League",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+    "description": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
+    "pubDate": "Mon, 21 Dec 2026 21:28:35 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+    "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+    "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+    "pubDate": "Mon, 21 Dec 2026 21:21:22 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "South Africa border plans take shape",
+    "link": "https://www.france24.com/en/south-africa-border-plans-take-shape",
+    "description": "In tonight's edition, Pretoria unveils where the first border facilities for processing refugees will be. Also, the final countdown to the elections comes as Nigeria observes public holidays for Christmas and for the New Year. And it's extra everything in Lagos, as the annual Dutty December festivit",
+    "pubDate": "Mon, 21 Dec 2026 21:20:22 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+    "link": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+    "description": "",
+    "pubDate": "Mon, 21 Dec 2026 21:18:17 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "When AI can outthink us, what still makes humans special?",
+    "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "description": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+    "pubDate": "Mon, 21 Dec 2026 21:08:03 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Four people killed in drone attack on Iraq highway",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+    "description": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
+    "pubDate": "Mon, 21 Dec 2026 21:05:29 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+    "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
+    "description": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
+    "pubDate": "Mon, 21 Dec 2026 20:59:07 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "description": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where t",
+    "pubDate": "2026-12-21T20:50:41.000Z",
+    "source": "The Verge",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Egyptian music legend Mohamed Mounir dies at 72",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
+    "description": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
+    "pubDate": "Mon, 21 Dec 2026 20:50:13 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "description": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+    "pubDate": "Mon, 21 Dec 2026 20:46:23 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+    "link": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf",
+    "description": "Russlands Geheimdienste setzen in Europa offenbar zunehmend auf Sabotage. Dabei kommen immer häufiger Brandsätze und Sprengstoff zum Einsatz. Wer führt die Anschläge aus und was will Moskau erreichen?",
+    "pubDate": "2026-12-21T20:38:00.000Z",
+    "source": "Deutsche Welle: DW.com Deutsch",
+    "category": "international"
+  },
+  {
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "description": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+    "pubDate": "Mon, 21 Dec 2026 20:29:59 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+    "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+    "description": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
+    "pubDate": "Mon, 21 Dec 2026 20:27:31 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
+    "link": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828?maca=de-rss-de-all-1119-rdf",
+    "description": "Krieg, Sanktionen und politische Unruhe belasten das Hochschulwesen im Iran. Internationaler akademischer Austausch ist nicht möglich, und der Wissenschaftsbetrug nimmt zu.",
+    "pubDate": "2026-12-21T20:20:00.000Z",
+    "source": "Deutsche Welle: DW.com Deutsch",
+    "category": "international"
+  },
+  {
+    "title": "The 2027 Chevy Silverado EV starts at $65,000, unless you want 300+ miles of range",
+    "link": "https://electrek.co/2026/12/21/the-chevy-silverado-ev-starts-at-65k-but-300-miles-costs-more/",
+    "description": "With the Ford F-150 Lightning gone, Chevy now has America’s most affordable full-size electric pickup. But you’ll have to pay more to get over 300 miles of range in the 2027 Silverado EV.\nmore…",
+    "pubDate": "Mon, 21 Dec 2026 20:15:02 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+    "link": "https://www.wired.com/story/best-tech-gifts-2026/",
+    "description": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+    "pubDate": "Mon, 21 Dec 2026 20:15:00 +0000",
+    "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+    "description": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+    "pubDate": "Mon, 21 Dec 2026 20:00:50 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+    "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+    "description": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+    "pubDate": "Mon, 21 Dec 2026 19:35:52 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "description": "Pricing will remain the same for both models.",
+    "pubDate": "Mon, 21 Dec 2026 19:30:00 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Denmark is the second country where *nobody* buys gas cars anymore",
+    "link": "https://electrek.co/2026/12/21/denmark-is-the-second-country-where-nobody-is-buying-gas-cars-anymore/",
+    "description": "Denmark has met the goal it set in 2020 for EV sales, now having 777,000 battery electric vehicles on its roads, and has become the second country with virtually no new gasoline-powered private car sales (though there’s an asterisk on that, stay tuned).\nThe goal was originally set for 2030 and was e",
+    "pubDate": "Mon, 21 Dec 2026 19:29:40 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
+    "pubDate": "Mon, 21 Dec 2026 19:26:41 +0000",
+    "source": "MIT Technology Review",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
     "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
     "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "pubDate": "Mon, 21 Dec 2026 15:50:04 GMT",
+    "pubDate": "Mon, 21 Dec 2026 19:12:03 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+    "link": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+    "description": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+    "pubDate": "Mon, 21 Dec 2026 19:11:18 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+    "link": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+    "description": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+    "pubDate": "Mon, 21 Dec 2026 19:08:04 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
+    "pubDate": "2026-12-21T19:00:00.000Z",
+    "source": "The Verge",
+    "category": "ai-tech"
+  },
+  {
+    "title": "EcoFlow DELTA 3 Max power station + 2x modular solar panels $1,229, Greenworks snow shovels/blowers 25% off, more",
+    "link": "https://electrek.co/2026/12/21/ecoflow-delta-3-max-power-station/",
+    "description": "EcoFlow is leading this week’s kickstart of Green Deals with a new 48-hour flash sale lineup that is seeing up to $1,834 savings on four units, including the 2,048Wh DELTA 3 Max Power Station with 2x 125W modular solar panels at $1,229, and others from $209. We also collected a number of Greenworks ",
+    "pubDate": "Mon, 21 Dec 2026 19:00:00 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "pubDate": "Mon, 21 Dec 2026 18:58:37 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+    "link": "https://www.qbitai.com/2026/12/518444.html",
+    "description": "“把AI当外挂换不来生产力”",
+    "pubDate": "Mon, 21 Dec 2026 18:42:33 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Will Benjamin Netanyahu be able to make a comeback?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+    "description": "Israel’s former prime minister calls on supporters to demonstrate.",
+    "pubDate": "Mon, 21 Dec 2026 18:41:17 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+    "link": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
+    "description": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors: this work develops a com",
+    "pubDate": "Mon, 21 Dec 2026 18:37:33 +0000",
+    "source": "Semiconductor Engineering",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+    "pubDate": "Mon, 21 Dec 2026 18:35:49 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+    "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+    "description": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
+    "pubDate": "Mon, 21 Dec 2026 18:26:21 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+    "link": "https://www.qbitai.com/2026/12/518393.html",
+    "description": "聚焦物理世界感知和本体控制",
+    "pubDate": "Mon, 21 Dec 2026 18:26:18 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
+  },
+  {
+    "title": "BMW’s cheapest electric SUV is getting an overhaul with more range and a high-tech interior",
+    "link": "https://electrek.co/2026/12/21/bmws-cheapest-electric-suv-overhaul-more-range-high-tech-interior/",
+    "description": "BMW is preparing to rework its smallest electric SUV from the ground up, bringing new batteries for more range, 800V charging, and a redesigned interior packed with its latest tech.\nmore…",
+    "pubDate": "Mon, 21 Dec 2026 18:14:50 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+    "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+    "description": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
+    "pubDate": "Mon, 21 Dec 2026 18:11:26 +0000",
+    "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "How Deep a Moat Does PDF Solutions Have?",
+    "link": "https://semiwiki.com/eda/pdf-solutions/377345-how-deep-a-moat-does-pdf-solutions-have/",
+    "description": "Examining the Moats Protecting PDF Solutions’ Infrastructure for Semiconductor Autonomy\nThe decision to invest in a software company has become fraught with the fear that AI is coming to eat its business. As AI makes it easier and faster to build software and competing capabilities, investors increa",
+    "pubDate": "Mon, 21 Dec 2026 18:00:42 +0000",
+    "source": "SemiWiki",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+    "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+    "pubDate": "Mon, 21 Dec 2026 17:59:27 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+    "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+    "description": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99",
+    "pubDate": "2026-12-21T17:57:29.000Z",
+    "source": "The Verge",
+    "category": "ai-tech"
+  },
+  {
+    "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
+    "link": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
+    "description": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
+    "pubDate": "Mon, 21 Dec 2026 17:50:09 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "pubDate": "Mon, 21 Dec 2026 17:42:29 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "European photonic quantum computing developer orders Riber MBE 412 Cluster system",
+    "link": "https://www.semiconductor-today.com/news_items/2026/dec/riber-211226.shtml",
+    "description": "Molecular beam epitaxy (MBE) system maker Riber S.A. of Bezons, France has received an order for an automated MBE 412 Cluster system from a European photonic quantum computing developer...",
+    "pubDate": "Mon, 21 Dec 2026 17:38:11 GMT",
+    "source": "lSemiconductor Today News",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Lebanon: Macron visits French peacekeepers",
+    "link": "https://www.france24.com/en/video/20261221-lebanon-macron-visits-french-peacekeepers",
+    "description": "🇱🇧 🇫🇷 French President Emmanuel #Macron visited French peacekeepers in #Lebanon on December 21. \n \nHis trip comes amid heightened tension between the Lebanese government and #Hezbollah.",
+    "pubDate": "Mon, 21 Dec 2026 17:34:46 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Sudan gold mine collapse kills at least 30 people",
+    "link": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
+    "description": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
+    "pubDate": "Mon, 21 Dec 2026 17:32:06 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Beyond Jane Austen: Rediscovering the forgotten women writers of the 19th century",
+    "link": "https://www.france24.com/en/beyond-jane-austen-rediscovering-the-forgotten-women-writers-of-the-19th-century",
+    "description": "Jane Austen is a name nearly everyone knows, a famous literary author from ((the late 18th and)) early 19th century whose books have stood the test of time and been adapted multiple times into movies and television series... but what did she read and what about her contemporaries?\n\nBut ever heard of",
+    "pubDate": "Mon, 21 Dec 2026 17:30:59 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+    "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+    "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The c",
+    "pubDate": "2026-12-21T17:22:16.000Z",
+    "source": "The Verge",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Russia accused of involvement in deadly Serbia factory blasts",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+    "description": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+    "pubDate": "Mon, 21 Dec 2026 17:08:05 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+    "link": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+    "description": "爱情、诗歌与纪念\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "Mon, 21 Dec 2026 17:07:13 +0000",
+    "source": "爱范儿",
+    "category": "ai-tech"
+  },
+  {
+    "title": "ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups",
+    "link": "https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/?utm_source=rss&utm_medium=rss&utm_campaign=zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups",
+    "description": "ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in early November.\nThe post ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups appeared first o",
+    "pubDate": "Mon, 21 Dec 2026 17:03:32 +0000",
+    "source": "Semiconductor Digest",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Rory Stewart: The United States may no longer be on our side",
+    "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+    "description": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
+    "pubDate": "Mon, 21 Dec 2026 17:00:00 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "MemStera Raises €2.5M to Build Photonic Memory Technology",
+    "link": "https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/?utm_source=rss&utm_medium=rss&utm_campaign=memstera-raises-e2-5m-to-build-photonic-memory-technology",
+    "description": "MemStera, the Dutch deep tech company that is building the world’s first native photonic memory for AI infrastructure to run entirely on light, has announced €2.5 million in pre-seed funding.\nThe post MemStera Raises €2.5M to Build Photonic Memory Technology appeared first on Semiconductor Digest.",
+    "pubDate": "Mon, 21 Dec 2026 16:55:34 +0000",
+    "source": "Semiconductor Digest",
+    "category": "semiconductor"
+  },
+  {
+    "title": "We may have spotted a cluster of the Universe's first stars",
+    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+    "description": "The earliest stars were built with little beyond hydrogen and helium.",
+    "pubDate": "Mon, 21 Dec 2026 16:54:31 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
+    "link": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
+    "description": "Thai police on Monday said they rescued another group of migrants, most of them Bangladeshis, on an island off the popular Thai tourist destination of Krabi, days after two men escaped a makeshift jungle camp with a barbed-wire perimeter on another island where scores were allegedly held for ransom ",
+    "pubDate": "Mon, 21 Dec 2026 16:54:03 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Son’s illegal electric motorbike landed his California father in felony charges",
+    "link": "https://electrek.co/2026/12/21/sons-illegal-electric-motorbike-landed-his-california-father-in-felony-charges/",
+    "description": "A Southern California father facing felony child endangerment charges after his 12-year-old son crashed an electric motorcycle is fighting to have the case dismissed, arguing that he had already taken steps to prevent his son from riding the vehicle.\nmore…",
+    "pubDate": "Mon, 21 Dec 2026 16:51:22 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+    "description": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+    "pubDate": "Mon, 21 Dec 2026 16:51:09 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Kia’s electric vans are about to get even smarter",
+    "link": "https://electrek.co/2026/12/21/kias-electric-vans-smarter/",
+    "description": "Kia has a much bigger plan for its electric vans that goes beyond hauling people or packages.\nmore…",
+    "pubDate": "Mon, 21 Dec 2026 16:49:47 +0000",
+    "source": "Electrek",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort",
+    "link": "https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/?utm_source=rss&utm_medium=rss&utm_campaign=thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport",
+    "description": "Enhanced Oregon facility helps customers across materials science, life sciences and semiconductor sectors solve complex scientific and industry challenges.\nThe post Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort appeared first on Semiconductor Digest.",
+    "pubDate": "Mon, 21 Dec 2026 16:49:37 +0000",
+    "source": "Semiconductor Digest",
+    "category": "semiconductor"
+  },
+  {
+    "title": "France’s foreign minister briefly visits Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+    "description": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
+    "pubDate": "Mon, 21 Dec 2026 16:47:53 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Greenland's PM says plan made in case he was seized by US",
+    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+    "description": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
+    "pubDate": "Mon, 21 Dec 2026 16:47:35 GMT",
+    "source": "BBC News",
+    "category": "international"
+  },
+  {
+    "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+    "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+    "description": "什么叫机械降神，这就叫机械降神\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "Mon, 21 Dec 2026 16:45:56 +0000",
+    "source": "爱范儿",
+    "category": "ai-tech"
+  },
+  {
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing",
+    "link": "https://www.semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing",
+    "description": "Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.\nThe post Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing appear",
+    "pubDate": "Mon, 21 Dec 2026 16:33:28 +0000",
+    "source": "Semiconductor Digest",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Benin footballers duck for cover as bees swarm pitch",
+    "link": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
+    "description": "A football match in Benin took an unexpected turn when a swarm of bees invaded the pitch, sending players diving to the ground and crawling towards the changing rooms.",
+    "pubDate": "Mon, 21 Dec 2026 16:25:34 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+    "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+    "description": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+    "pubDate": "Mon, 21 Dec 2026 16:23:31 +0000",
+    "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+    "link": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+    "description": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial sectors leading growth in the first half.\nThe post U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures appeared first on EE Times.",
+    "pubDate": "Mon, 21 Dec 2026 16:19:49 +0000",
+    "source": "EE Times",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
+    "link": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+    "description": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN ​mission. The current peacekeeping mission known as UNIFIL is s",
+    "pubDate": "Mon, 21 Dec 2026 16:13:33 GMT",
+    "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Serbian police arrest former PM and eight others over corruption",
+    "link": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption?traffic_source=rss",
+    "description": "The detainees are being held on suspicion of abuse of office, money laundering and tax evasion.",
+    "pubDate": "Mon, 21 Dec 2026 16:08:26 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
+    "description": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
+    "pubDate": "Mon, 21 Dec 2026 16:08:03 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+    "link": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+    "description": "The chain’s new Cook to Needs tool will offer employees predictions for ingredient needs based on sales data and catering orders.",
+    "pubDate": "Mon, 21 Dec 2026 11:05:20 -0500",
+    "source": "Supply Chain Dive - Latest News",
+    "category": "supply-chain"
+  },
+  {
+    "title": "Motherson to buy control of Ayala's IMI, eyeing entry into India's EMS market",
+    "link": "https://www.digitimes.com/news/a20261221VL213/ems-market-electronics-manufacturing-price.html",
+    "description": "India's Samvardhana Motherson International has agreed to acquire control of Philippine electronics manufacturer Integrated Micro-Electronics (IMI) from Ayala Corp., a deal the auto-parts giant says will give it a global electronics manufacturing services (EMS) platform and a route into India's EMS ",
+    "pubDate": "Mon, 21 Dec 2026 16:05:00 GMT",
+    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
+    "category": "semiconductor"
+  },
+  {
+    "title": "Is UK PM Andy Burnham on track to end homelessness?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
+    "description": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
+    "pubDate": "Mon, 21 Dec 2026 16:04:15 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "At least three killed after Israel shells UNRWA building in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
+    "description": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
+    "pubDate": "Mon, 21 Dec 2026 16:01:21 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "category": "international"
+  },
+  {
+    "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+    "link": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+    "description": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+    "pubDate": "Mon, 21 Dec 2026 16:00:33 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Scaling Coherent Chiplet Systems with CXL 4.0-over-UCIe 3.0",
+    "link": "https://semiwiki.com/eda/siemens-eda/377287-scaling-coherent-chiplet-systems-with-cxl-4-0-over-ucie-3-0/",
+    "description": "By Kartik Sahajpal and Karan Tiwari, Siemens EDA\nChiplet architectures allow system designers to integrate processors, GPUs, accelerators, memory, and I/O across multiple dies in a single package. Compute Express Link (CXL) brings a coherent protocol model to these systems, while Universal Chiplet I",
+    "pubDate": "Mon, 21 Dec 2026 16:00:33 +0000",
+    "source": "SemiWiki",
+    "category": "semiconductor"
+  },
+  {
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    "pubDate": "Mon, 21 Dec 2026 15:54:41 GMT",
     "source": "BBC News",
     "category": "international"
   },
@@ -80,7 +864,7 @@
     "category": "semiconductor"
   },
   {
-    "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+    "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
     "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
     "description": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
     "pubDate": "Mon, 21 Dec 2026 15:23:05 GMT",
@@ -160,17 +944,9 @@
     "category": "ai-tech"
   },
   {
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "pubDate": "Mon, 21 Dec 2026 14:53:39 GMT",
-    "source": "BBC News",
-    "category": "international"
-  },
-  {
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-    "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
     "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
     "source": "TechCrunch",
     "category": "ai-tech"
@@ -192,7 +968,7 @@
     "category": "international"
   },
   {
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "pubDate": "Mon, 21 Dec 2026 14:34:10 +0000",
@@ -224,19 +1000,19 @@
     "category": "ai-tech"
   },
   {
-    "title": "Football match in Benin halted after swarm of bees invades pitch",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
-    "description": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
-    "pubDate": "Mon, 21 Dec 2026 14:01:14 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international"
-  },
-  {
     "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
     "link": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
     "description": "Saddam Haftar, the son of Libya's powerful military commander Khalifa Haftar, has replaced his father as the leader of the eastern Libyan National Army, three eastern-based lawmakers and local media said on Monday.",
     "pubDate": "Mon, 21 Dec 2026 14:01:14 GMT",
     "source": "France 24 - International breaking news, top stories and headlines",
+    "category": "international"
+  },
+  {
+    "title": "Football match in Benin halted after swarm of bees invades pitch",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+    "description": "A football match in Benin was halted after a swarm of bees invaded the pitch, forcing players to take cover.",
+    "pubDate": "Mon, 21 Dec 2026 14:01:14 +0000",
+    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
     "category": "international"
   },
   {
@@ -384,6 +1160,14 @@
     "category": "international"
   },
   {
+    "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
+    "link": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
+    "description": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals.",
+    "pubDate": "Mon, 21 Dec 2026 07:51:00 -0500",
+    "source": "Supply Chain Dive - Latest News",
+    "category": "supply-chain"
+  },
+  {
     "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
     "link": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss",
     "description": "World champions India host neighbours Sri Lanka in a three-match T20 series to wrap up the year. Here's what to know.",
@@ -414,6 +1198,14 @@
     "pubDate": "Mon, 21 Dec 2026 12:45:40 GMT",
     "source": "France 24 - International breaking news, top stories and headlines",
     "category": "international"
+  },
+  {
+    "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
+    "link": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+    "description": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
+    "pubDate": "Mon, 21 Dec 2026 07:32:00 -0500",
+    "source": "Supply Chain Dive - Latest News",
+    "category": "supply-chain"
   },
   {
     "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
@@ -464,19 +1256,19 @@
     "category": "ai-tech"
   },
   {
-    "title": "When we look at AI all we see is ourselves",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-    "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
-    "pubDate": "2026-12-21T12:00:00.000Z",
-    "source": "The Verge",
-    "category": "ai-tech"
-  },
-  {
     "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
     "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
     "description": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
     "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
     "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "When we look at AI all we see is ourselves",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+    "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
+    "pubDate": "2026-12-21T12:00:00.000Z",
+    "source": "The Verge",
     "category": "ai-tech"
   },
   {
@@ -592,22 +1384,6 @@
     "category": "international"
   },
   {
-    "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
-    "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
-    "description": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
-    "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Why People Hate Data Centers This Time Around",
-    "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-    "description": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-    "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech"
-  },
-  {
     "title": "2026 Was the Year of ‘Too Big to Fire’",
     "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
     "description": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
@@ -619,6 +1395,22 @@
     "title": "Rich People Can’t Buy Elections Like They Used To",
     "link": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
     "description": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+    "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
+    "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare",
+    "link": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/",
+    "description": "Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.",
+    "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
+    "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "Why People Hate Data Centers This Time Around",
+    "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "description": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
     "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
     "source": "WIRED",
     "category": "ai-tech"
@@ -637,6 +1429,14 @@
     "description": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
     "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
     "source": "WIRED",
+    "category": "ai-tech"
+  },
+  {
+    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "link": "https://www.qbitai.com/2026/12/518369.html",
+    "description": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+    "pubDate": "Mon, 21 Dec 2026 10:55:33 +0000",
+    "source": "量子位",
     "category": "ai-tech"
   },
   {
@@ -702,6 +1502,14 @@
     "pubDate": "Mon, 21 Dec 2026 10:43:05 +0000",
     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
     "category": "international"
+  },
+  {
+    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+    "link": "https://www.qbitai.com/2026/12/518337.html",
+    "description": "一场实操、六场分享，全景透视大模型高性能推理",
+    "pubDate": "Mon, 21 Dec 2026 10:35:36 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
   },
   {
     "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
@@ -854,14 +1662,6 @@
     "pubDate": "Mon, 21 Dec 2026 10:00:00 +0000",
     "source": "MIT Technology Review",
     "category": "ai-tech"
-  },
-  {
-    "title": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
-    "link": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
-    "description": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion that killed more than 220 people, injured more than 6,500 and disfigured swathes of the capital. The judge in charge of investigations a",
-    "pubDate": "Mon, 21 Dec 2026 09:50:55 GMT",
-    "source": "France 24 - International breaking news, top stories and headlines",
-    "category": "international"
   },
   {
     "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
@@ -1104,6 +1904,14 @@
     "category": "ai-tech"
   },
   {
+    "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+    "link": "https://www.qbitai.com/2026/12/518311.html",
+    "description": "行业首个RUA实时动态操作评测基准",
+    "pubDate": "Mon, 21 Dec 2026 08:34:59 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
+  },
+  {
     "title": "Smart robot alliance rallies 300 Taiwan firms for key modules, global partnerships",
     "link": "https://www.digitimes.com/news/a20261221PD230/taiwan-robot-alliance-development-technology.html",
     "description": "The Taiwan Intelligent Robotics Applications Alliance (TIRAA) was officially established on December 18, bringing together more than 300 Taiwan companies to develop key modules for smart robots and pursue cooperation with Japan, Germany, and the US. Asus co-CEO Samson Hu serves as the alliance's cha",
@@ -1118,6 +1926,14 @@
     "pubDate": "Mon, 21 Dec 2026 08:20:00 GMT",
     "source": "DIGITIMES: News and Insight of the Global Supply Chain",
     "category": "semiconductor"
+  },
+  {
+    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+    "link": "https://www.qbitai.com/2026/12/518294.html",
+    "description": "五款Agent中仅一款通过率超50%",
+    "pubDate": "Mon, 21 Dec 2026 08:12:50 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
   },
   {
     "title": "极氪首次卖到139.9万元，要把「光辉」做成自己的迈巴赫",
@@ -1176,9 +1992,9 @@
     "category": "semiconductor"
   },
   {
-    "title": "So Long And Thanks For All The MIPs",
+    "title": "So Long, And Thanks For All The MIPs",
     "link": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips/",
-    "description": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation.\nThe post So Long And Thanks For All The MIPs appeared first on Semiconductor Engineering.",
+    "description": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation.\nThe post So Long, And Thanks For All The MIPs appeared first on Semiconductor Engineering.",
     "pubDate": "Mon, 21 Dec 2026 08:01:39 +0000",
     "source": "Semiconductor Engineering",
     "category": "semiconductor"
@@ -1352,6 +2168,14 @@
     "category": "semiconductor"
   },
   {
+    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "link": "https://www.qbitai.com/2026/12/518289.html",
+    "description": "把“人机共生社会”装进一个手机App",
+    "pubDate": "Mon, 21 Dec 2026 06:39:21 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
+  },
+  {
     "title": "Taipower submits restart plan for Taiwan's Second Nuclear Power Plant for safety review",
     "link": "https://www.digitimes.com/news/a20261220PD200/taiwan-power-company-nuclear-plant.html",
     "description": "Taiwan Power Company (Taipower) formally submitted the restart plan for the Second Nuclear Power Plant to Taiwan's Nuclear Safety Commission (NSC) for review on December 18. Taipower said the submission was made in accordance with legal procedures and does not mean the plant has been approved to res",
@@ -1454,6 +2278,14 @@
     "pubDate": "Mon, 21 Dec 2026 04:56:57 GMT",
     "source": "BBC News",
     "category": "international"
+  },
+  {
+    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "link": "https://www.qbitai.com/2026/12/518286.html",
+    "description": "",
+    "pubDate": "Mon, 21 Dec 2026 04:16:35 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
   },
   {
     "title": "Taiwan robotics alliance pushes common modules as fragmented supply chain slows commercialization",
@@ -1688,6 +2520,14 @@
     "category": "semiconductor"
   },
   {
+    "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
+    "link": "https://www.qbitai.com/2026/12/518279.html",
+    "description": "蔚来再立3年内Flag",
+    "pubDate": "Mon, 21 Dec 2026 01:00:19 +0000",
+    "source": "量子位",
+    "category": "ai-tech"
+  },
+  {
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
     "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
@@ -1738,7 +2578,7 @@
   {
     "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
     "link": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-    "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+    "description": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would demonstrate that Canada is a reliable economic partner.",
     "pubDate": "Mon, 21 Dec 2026 00:28:22 GMT",
     "source": "BBC News",
     "category": "international"
@@ -1790,6 +2630,14 @@
     "pubDate": "Mon, 21 Dec 2026 00:04:47 GMT",
     "source": "DIGITIMES: News and Insight of the Global Supply Chain",
     "category": "semiconductor"
+  },
+  {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "pubDate": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "source": "OpenAI News",
+    "category": "ai-tech"
   },
   {
     "title": "India opens Semicon 2.0 design funding, aims for 40% of global chip design workforce by 2032",
@@ -1944,26 +2792,10 @@
     "category": "semiconductor"
   },
   {
-    "title": "The Verge’s 2026 holiday gift guide",
-    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-    "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-    "pubDate": "2026-12-20T18:00:00.000Z",
-    "source": "The Verge",
-    "category": "ai-tech"
-  },
-  {
     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
     "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
     "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
     "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-    "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-    "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-    "pubDate": "Sun, 20 Dec 2026 17:05:00 +0000",
     "source": "TechCrunch",
     "category": "ai-tech"
   },
@@ -1984,43 +2816,11 @@
     "category": "international"
   },
   {
-    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-    "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-    "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Hybrid Bonding: Beyond Interconnect Density",
-    "link": "https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/",
-    "description": "Hybrid bonding is emerging as an important enabling technology for the next generation of high-performance computing, AI accelerators, and three-dimensional semiconductor integration.\nBy replacing conventional solder-based interconnections with direct copper and dielectric bonding, hybrid bonding pr",
-    "pubDate": "Sun, 20 Dec 2026 16:00:31 +0000",
-    "source": "SemiWiki",
-    "category": "semiconductor"
-  },
-  {
     "title": "Rumor: Peugeot plans to make its 805 hp reborn rally racer a reality",
     "link": "https://electrek.co/2026/12/20/rumor-peugeot-plans-to-make-its-805-hp-reborn-rally-racer-a-reality/",
     "description": "Rumors are swirling that Peugeot is making plans to put its wild, 805 hp all-wheel-drive e-T16 hyper hatch into production as the French car brand begins developing a viable business case for reborn rally racer.\nmore…",
     "pubDate": "Sun, 20 Dec 2026 14:04:23 +0000",
     "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "CEO Interview with Kurt Busch of Syntiant",
-    "link": "https://semiwiki.com/ceo-interviews/376259-ceo-interview-with-kurt-busch-of-syntiant/",
-    "description": "Kurt Busch is the chief executive officer of Syntiant Corp. He has extensive experience in product development, having driven the successful launch of new products, ranging from SaaS and semiconductors for telecom and broadcast video to consumer electronics and data center systems. Prior to Syntiant",
-    "pubDate": "Sun, 20 Dec 2026 14:00:41 +0000",
-    "source": "SemiWiki",
-    "category": "semiconductor"
-  },
-  {
-    "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-    "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limite",
-    "pubDate": "2026-12-20T14:00:00.000Z",
-    "source": "The Verge",
     "category": "ai-tech"
   },
   {
@@ -2032,43 +2832,11 @@
     "category": "ai-tech"
   },
   {
-    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-    "link": "https://www.qbitai.com/2026/12/518186.html",
-    "description": "从算得更少转向硬件代价最小",
-    "pubDate": "Sun, 20 Dec 2026 13:10:09 +0000",
-    "source": "量子位",
-    "category": "ai-tech"
-  },
-  {
-    "title": "The US is supercharging car dependency",
-    "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-    "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday of",
-    "pubDate": "2026-12-20T13:00:00.000Z",
-    "source": "The Verge",
-    "category": "ai-tech"
-  },
-  {
     "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
     "link": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
     "description": "Fighting out of Irving, Texas and weighing in at nearly 1.3 million lbs. with 2,682 hp and nearly half a million pounds of crowd force, the new Caterpillar 6060 Electric mining shovel is the zero-emission metal suit Ellen Ripley would pick – to fight Godzilla!\nmore…",
     "pubDate": "Sun, 20 Dec 2026 12:59:06 +0000",
     "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-    "link": "https://www.qbitai.com/2026/12/518072.html",
-    "description": "俄罗斯方块专治顶级AI",
-    "pubDate": "Sun, 20 Dec 2026 12:53:41 +0000",
-    "source": "量子位",
-    "category": "ai-tech"
-  },
-  {
-    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-    "link": "https://www.qbitai.com/2026/12/518024.html",
-    "description": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-    "pubDate": "Sun, 20 Dec 2026 12:47:42 +0000",
-    "source": "量子位",
     "category": "ai-tech"
   },
   {
@@ -2136,12 +2904,103 @@
     "category": "ai-tech"
   },
   {
+    "title": "The Verge’s 2026 holiday gift guide",
+    "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+    "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+    "pubDate": "2026-12-20T18:00:00.000Z",
+    "source": "The Verge",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+    "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+    "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+    "pubDate": "Sun, 20 Dec 2026 17:05:00 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "Hybrid Bonding: Beyond Interconnect Density",
+    "link": "https://semiwiki.com/3dic/377564-hybrid-bonding-beyond-interconnect-density/",
+    "description": "Hybrid bonding is emerging as an important enabling technology for the next generation of high-performance computing, AI accelerators, and three-dimensional semiconductor integration.\nBy replacing conventional solder-based interconnections with direct copper and dielectric bonding, hybrid bonding pr",
+    "pubDate": "Sun, 20 Dec 2026 16:00:31 +0000",
+    "source": "SemiWiki",
+    "category": "semiconductor",
+    "_stale": true
+  },
+  {
+    "title": "CEO Interview with Kurt Busch of Syntiant",
+    "link": "https://semiwiki.com/ceo-interviews/376259-ceo-interview-with-kurt-busch-of-syntiant/",
+    "description": "Kurt Busch is the chief executive officer of Syntiant Corp. He has extensive experience in product development, having driven the successful launch of new products, ranging from SaaS and semiconductors for telecom and broadcast video to consumer electronics and data center systems. Prior to Syntiant",
+    "pubDate": "Sun, 20 Dec 2026 14:00:41 +0000",
+    "source": "SemiWiki",
+    "category": "semiconductor",
+    "_stale": true
+  },
+  {
+    "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+    "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+    "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limite",
+    "pubDate": "2026-12-20T14:00:00.000Z",
+    "source": "The Verge",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+    "link": "https://www.qbitai.com/2026/12/518186.html",
+    "description": "从算得更少转向硬件代价最小",
+    "pubDate": "Sun, 20 Dec 2026 13:10:09 +0000",
+    "source": "量子位",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "The US is supercharging car dependency",
+    "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+    "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday of",
+    "pubDate": "2026-12-20T13:00:00.000Z",
+    "source": "The Verge",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+    "link": "https://www.qbitai.com/2026/12/518072.html",
+    "description": "俄罗斯方块专治顶级AI",
+    "pubDate": "Sun, 20 Dec 2026 12:53:41 +0000",
+    "source": "量子位",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "link": "https://www.qbitai.com/2026/12/518024.html",
+    "description": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+    "pubDate": "Sun, 20 Dec 2026 12:47:42 +0000",
+    "source": "量子位",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
     "link": "https://www.wired.com/story/best-coffee-subscription/",
     "description": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
     "pubDate": "Sun, 20 Dec 2026 11:06:00 +0000",
     "source": "WIRED",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
@@ -2149,7 +3008,8 @@
     "description": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
     "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
     "source": "WIRED",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "What does Trump's 'made in China' remark expose about US chip export policy?",
@@ -2157,7 +3017,8 @@
     "description": "President Donald Trump's description of Taiwan-made chips as \"made in China\" exposes a split in US export policy: Congress is writing anti-diversion rules into law, while the White House treats chip access as a bargaining chip with Beijing. Which track prevails will shape how tightly controls are en",
     "pubDate": "Sun, 20 Dec 2026 09:27:56 GMT",
     "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor"
+    "category": "semiconductor",
+    "_stale": true
   },
   {
     "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
@@ -2165,7 +3026,8 @@
     "description": "科学大模型正在突破人类感知极限",
     "pubDate": "Sun, 20 Dec 2026 09:23:58 +0000",
     "source": "量子位",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
@@ -2173,7 +3035,8 @@
     "description": "一方客厅养一方机器人，专治买完吃灰",
     "pubDate": "Sun, 20 Dec 2026 09:19:59 +0000",
     "source": "量子位",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "USA vermuten Moskau hinter Explosionskatastrophe in Serbien",
@@ -2181,7 +3044,8 @@
     "description": "US-Geheimdienste gehen einem Medienbericht zufolge davon aus, dass Russland hinter der Explosionskatastrophe in Serbien vor einer Woche steckt. Das russische Außenministerium spricht von \"Russophobie\".",
     "pubDate": "2026-12-20T08:34:00.000Z",
     "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international"
+    "category": "international",
+    "_stale": true
   },
   {
     "title": "博世陈大宇：全球视眼，将中国智驾带向更广阔的市场",
@@ -2189,7 +3053,8 @@
     "description": "陈大宇：各位来宾各位合作伙伴，大家好，非常高兴来到地平线的技术生态大会，我简单做一个自我介绍，我叫陈大宇，来自博世智能驾控中国区，负责智驾业务。\n听了上午嘉宾们的很多讨论，我有一个感想：有些话题，尤其是今年发生的、关于整车出海的话题，让我印象特别深刻。所以今天我想跟大家聊一个正在发生、且正在重塑行业的话题，就是中国智能驾驶出海。\n我们可以看看现状。第一页有两个基本判断：第一，中国已成为智驾的创新策源地。除了大家都知道的特斯拉确实很强外，大量创新其实都发生在中国。看数据，L2 辅助驾驶普及率已从 2023 年的 30% 提升到今年的 70%，中国进入大规模普及阶段；高阶辅助驾驶去年从 9% 直接",
     "pubDate": "Sun, 20 Dec 2026 15:30:00 +0800",
     "source": "雷峰网",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
@@ -2197,7 +3062,8 @@
     "description": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
     "pubDate": "Sun, 20 Dec 2026 07:11:46 +0000",
     "source": "量子位",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
@@ -2205,7 +3071,8 @@
     "description": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
     "pubDate": "Sun, 20 Dec 2026 07:04:25 +0000",
     "source": "量子位",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
@@ -2213,191 +3080,8 @@
     "description": "A社禁止外人用Claude研究预训练，自家模型却不受限",
     "pubDate": "Sun, 20 Dec 2026 07:02:36 +0000",
     "source": "量子位",
-    "category": "ai-tech"
-  },
-  {
-    "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
-    "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
-    "description": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030.",
-    "pubDate": "Sun, 20 Dec 2026 04:52:19 +0000",
-    "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
-    "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
-    "description": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million.\nmore…",
-    "pubDate": "Sun, 20 Dec 2026 03:47:11 +0000",
-    "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
-    "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
-    "description": "数学进入了一个新纪元。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "Sun, 20 Dec 2026 03:11:08 +0000",
-    "source": "爱范儿",
-    "category": "ai-tech"
-  },
-  {
-    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-    "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-    "pubDate": "Sun, 20 Dec 2026 00:49:44 GMT",
-    "source": "BBC News",
-    "category": "international"
-  },
-  {
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "pubDate": "Sun, 20 Dec 2026 00:40:33 GMT",
-    "source": "BBC News",
-    "category": "international"
-  },
-  {
-    "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-    "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-    "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-    "pubDate": "Sun, 20 Dec 2026 00:16:54 GMT",
-    "source": "BBC News",
-    "category": "international"
-  },
-  {
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT",
-    "source": "BBC News",
-    "category": "international"
-  },
-  {
-    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-    "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-    "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
-    "pubDate": "Sat, 19 Dec 2026 21:46:30 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-    "description": "NYC passed a separate ban on December 12.",
-    "pubDate": "Sat, 19 Dec 2026 21:26:42 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "A Complete Guide to New Year in Japan",
-    "link": "https://www.nippon.com/en/articles/-/59039",
-    "description": "New Year is Japan’s most important annual celebration. This guide introduces the time-honored foods, decorations, and rituals associated with the season through 14 keywords.",
-    "pubDate": "Sun, 20 Dec 2026 06:00:00 +0900",
-    "source": "nippon.com / en",
-    "category": "international"
-  },
-  {
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
-    "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
-    "description": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year.\nmore…",
-    "pubDate": "Sat, 19 Dec 2026 18:28:08 +0000",
-    "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Steinmeier nach Breitscheidplatz-Anschlag: Der Staat hat versagt",
-    "link": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf",
-    "description": "Beim Gedenken an das Berliner Attentat vor zehn Jahren zieht der Bundespräsident eine kritische Bilanz. Wo der Staat Fehler gemacht habe, müsse er sie korrigieren, \"wo er Lücken gelassen hat, muss er sie schließen.\"",
-    "pubDate": "2026-12-19T18:05:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international"
-  },
-  {
-    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-    "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-    "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "The best gadgets to make traveling easier this holiday season",
-    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-    "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-    "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
-    "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
-    "description": "Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation.\nmore…",
-    "pubDate": "Sat, 19 Dec 2026 17:10:19 +0000",
-    "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-    "link": "https://www.qbitai.com/2026/12/518011.html",
-    "description": "想成为死前发财的游戏界梵高。",
-    "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
-    "source": "量子位",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Afrikas Opposition zunehmend unter Druck",
-    "link": "https://www.dw.com/de/afrikas-opposition-zunehmend-unter-druck/a-80247273?maca=de-rss-de-all-1119-rdf",
-    "description": "Oppositionelle in Afrika sehen sich durch Verhaftungswellen in ihrer Arbeit behindert, politische Aktivitäten sind zunehmend beschränkt. Ein Muster, das sich in vielen Ländern beobachten lässt.",
-    "pubDate": "2026-12-19T14:56:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international"
-  },
-  {
-    "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
-    "link": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
-    "description": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative e",
-    "pubDate": "Sat, 19 Dec 2026 14:40:00 +0000",
-    "source": "Electrek",
-    "category": "ai-tech"
-  },
-  {
-    "title": "Holodomor: 102 Jahre alter Ukrainer erinnert an Hungersnot von 1933",
-    "link": "https://www.dw.com/de/holodomor-102-jahre-alter-ukrainer-erinnert-an-hungersnot-von-1933/a-80256766?maca=de-rss-de-all-1119-rdf",
-    "description": "Der 102-jährige Mychajlo Rudenko berichtet der DW, wie seiner Familie während des Holodomor 1932/33 alle Lebensmittel weggenommen wurden, wie Angehörige verhungerten und wie seine Mutter versuchte, ihre Kinder zu retten.",
-    "pubDate": "2026-12-19T14:21:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international"
-  },
-  {
-    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-    "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-    "description": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-    "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech"
-  },
-  {
-    "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-    "link": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/",
-    "description": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
-    "pubDate": "Sat, 19 Dec 2026 12:30:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech"
+    "category": "ai-tech",
+    "_stale": true
   },
   {
     "title": "告别按token算账，AI生意转向按结果成交",
@@ -2544,6 +3228,15 @@
     "_stale": true
   },
   {
+    "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+    "link": "https://electrek.co/2026/12/19/frances-new-100-mph-electric-sleeper-trains-dont-quit-when-the-cables-end/",
+    "description": "With massively powerful electric drive motors designed to run on overhead catenary power and switch seamlessly to diesel generators on non-electrified lines, 27 new dual-mode hybrid Stadler Eurodual locomotives ordered through Alpha Trains will be challenging short-haul flights out of Paris by 2030.",
+    "pubDate": "Sun, 20 Dec 2026 04:52:19 +0000",
+    "source": "Electrek",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "US strike on alleged drug boat in Caribbean kills four",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
     "description": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
@@ -2625,6 +3318,15 @@
     "_stale": true
   },
   {
+    "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+    "link": "https://electrek.co/2026/12/19/volvo-cars-offloads-factories-in-chengdu-and-ghent-in-struggle-for-survival/",
+    "description": "Facing down a “critical” existential crisis, Volvo Cars is buying time by transferring control of two major manufacturing facilities to its Chinese partner, Geely, in a pair of restructuring deals valued at a combined $580 million.\nmore…",
+    "pubDate": "Sun, 20 Dec 2026 03:47:11 +0000",
+    "source": "Electrek",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就",
     "link": "https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html",
     "description": "各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。\n年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。\n我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而是一场供应链、产业链共同的远征。它既需要仰望星空的理想，也需要脚踏实地的坚守，更需要产业链伙伴在漫长岁月中彼此信任、彼此成就。我们希望地平线能够成为这场远征中最值得信赖的伙伴。\n11年前，我们只有一间办公室和一支初创团队，那个时候很少有人相信，一家中国初创公司能够把车规级芯片做出来，还能够真正量产上",
@@ -2703,6 +3405,15 @@
     "pubDate": "Sun, 20 Dec 2026 03:14:20 +0000",
     "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
     "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+    "link": "https://www.ifanr.com/1702743?utm_source=rss&utm_medium=rss&utm_campaign",
+    "description": "数学进入了一个新纪元。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "Sun, 20 Dec 2026 03:11:08 +0000",
+    "source": "爱范儿",
+    "category": "ai-tech",
     "_stale": true
   },
   {
@@ -2796,6 +3507,15 @@
     "_stale": true
   },
   {
+    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+    "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+    "pubDate": "Sun, 20 Dec 2026 00:49:44 GMT",
+    "source": "BBC News",
+    "category": "international",
+    "_stale": true
+  },
+  {
     "title": "Kingwaytek eyes 2027 autonomous driving commercialization as new profit driver",
     "link": "https://www.digitimes.com/news/a20261218PD222/autonomous-driving-online-kingwaytek-2027-profit.html",
     "description": "Taiwan-based Kingwaytek Technology held an online investor conference on December 17, during which general manager San Huang said the company has spent a decade developing autonomous driving technologies, progressing from validating whether autonomous vehicles could operate to providing commercial s",
@@ -2814,12 +3534,30 @@
     "_stale": true
   },
   {
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "pubDate": "Sun, 20 Dec 2026 00:40:33 GMT",
+    "source": "BBC News",
+    "category": "international",
+    "_stale": true
+  },
+  {
     "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
     "link": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html",
     "description": "South Korean AI chip startup Rebellions is accelerating its expansion into the public sector, seeking to improve the commercial competitiveness of its internally developed neural processing units (NPUs) through deployments in government services, power infrastructure and public safety, while pursuin",
     "pubDate": "Sun, 20 Dec 2026 00:40:25 GMT",
     "source": "DIGITIMES: News and Insight of the Global Supply Chain",
     "category": "semiconductor",
+    "_stale": true
+  },
+  {
+    "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+    "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+    "description": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+    "pubDate": "Sun, 20 Dec 2026 00:16:54 GMT",
+    "source": "BBC News",
+    "category": "international",
     "_stale": true
   },
   {
@@ -2886,6 +3624,15 @@
     "_stale": true
   },
   {
+    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT",
+    "source": "BBC News",
+    "category": "international",
+    "_stale": true
+  },
+  {
     "title": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
     "link": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out",
     "description": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by academics at the University of McGill in Canada called \"Falling down to stay ahead\" tries to understand th",
@@ -2931,12 +3678,48 @@
     "_stale": true
   },
   {
+    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "description": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "pubDate": "Sat, 19 Dec 2026 21:46:30 +0000",
+    "source": "Ars Technica",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "description": "NYC passed a separate ban on December 12.",
+    "pubDate": "Sat, 19 Dec 2026 21:26:42 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "Nigeria faces widespread electricity outage",
     "link": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
     "description": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadi",
     "pubDate": "Sat, 19 Dec 2026 21:17:44 GMT",
     "source": "France 24 - International breaking news, top stories and headlines",
     "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "A Complete Guide to New Year in Japan",
+    "link": "https://www.nippon.com/en/articles/-/59039",
+    "description": "New Year is Japan’s most important annual celebration. This guide introduces the time-honored foods, decorations, and rituals associated with the season through 14 keywords.",
+    "pubDate": "Sun, 20 Dec 2026 06:00:00 +0900",
+    "source": "nippon.com / en",
+    "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
     "_stale": true
   },
   {
@@ -2955,6 +3738,15 @@
     "pubDate": "Sat, 19 Dec 2026 20:17:34 GMT",
     "source": "France 24 - International breaking news, top stories and headlines",
     "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
     "_stale": true
   },
   {
@@ -2985,12 +3777,39 @@
     "_stale": true
   },
   {
+    "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+    "link": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
+    "description": "The Cincinnati Metro area is entering a new era of public transportation with the deployment of its first battery-electric transit bus. The new buses will be bringing quieter, cleaner transit options to a bus network that serves up millions of passenger trips each year.\nmore…",
+    "pubDate": "Sat, 19 Dec 2026 18:28:08 +0000",
+    "source": "Electrek",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
     "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
     "description": "",
     "pubDate": "Sat, 19 Dec 2026 18:25:32 GMT",
     "source": "France 24 - International breaking news, top stories and headlines",
     "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "Steinmeier nach Breitscheidplatz-Anschlag: Der Staat hat versagt",
+    "link": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf",
+    "description": "Beim Gedenken an das Berliner Attentat vor zehn Jahren zieht der Bundespräsident eine kritische Bilanz. Wo der Staat Fehler gemacht habe, müsse er sie korrigieren, \"wo er Lücken gelassen hat, muss er sie schließen.\"",
+    "pubDate": "2026-12-19T18:05:00.000Z",
+    "source": "Deutsche Welle: DW.com Deutsch",
+    "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+    "link": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+    "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "pubDate": "Sat, 19 Dec 2026 18:00:00 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
     "_stale": true
   },
   {
@@ -3003,12 +3822,30 @@
     "_stale": true
   },
   {
+    "title": "The best gadgets to make traveling easier this holiday season",
+    "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+    "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+    "pubDate": "Sat, 19 Dec 2026 17:23:18 +0000",
+    "source": "TechCrunch",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT",
     "source": "BBC News",
     "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+    "link": "https://electrek.co/2026/12/19/oxa-nexsys-physical-ai-becomes-first-to-receive-tuv-sud-safety-certification/",
+    "description": "Physical AI experts Oxa made a bit of history this week, by becoming the first company in the world to have a Physical AI certified to perform a safety function under the EU’s new TÜV SÜD Machinery Regulation.\nmore…",
+    "pubDate": "Sat, 19 Dec 2026 17:10:19 +0000",
+    "source": "Electrek",
+    "category": "ai-tech",
     "_stale": true
   },
   {
@@ -3084,6 +3921,15 @@
     "_stale": true
   },
   {
+    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "link": "https://www.qbitai.com/2026/12/518011.html",
+    "description": "想成为死前发财的游戏界梵高。",
+    "pubDate": "Sat, 19 Dec 2026 15:59:08 +0000",
+    "source": "量子位",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
     "link": "https://www.qbitai.com/2026/12/518009.html",
     "description": "没拍到的东西，也能被AI猜出来了！",
@@ -3117,6 +3963,33 @@
     "pubDate": "2026-12-19T15:00:00.000Z",
     "source": "The Verge",
     "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "Afrikas Opposition zunehmend unter Druck",
+    "link": "https://www.dw.com/de/afrikas-opposition-zunehmend-unter-druck/a-80247273?maca=de-rss-de-all-1119-rdf",
+    "description": "Oppositionelle in Afrika sehen sich durch Verhaftungswellen in ihrer Arbeit behindert, politische Aktivitäten sind zunehmend beschränkt. Ein Muster, das sich in vielen Ländern beobachten lässt.",
+    "pubDate": "2026-12-19T14:56:00.000Z",
+    "source": "Deutsche Welle: DW.com Deutsch",
+    "category": "international",
+    "_stale": true
+  },
+  {
+    "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+    "link": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was/",
+    "description": "Shipping containers are one of the most useful pieces of international standardization of the last century, going far beyond their original intended purpose of global cargo. The rugged, watertight boxes are perfect for cheap, simple storage sheds and workshops, and the internet is full of creative e",
+    "pubDate": "Sat, 19 Dec 2026 14:40:00 +0000",
+    "source": "Electrek",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
+    "title": "Holodomor: 102 Jahre alter Ukrainer erinnert an Hungersnot von 1933",
+    "link": "https://www.dw.com/de/holodomor-102-jahre-alter-ukrainer-erinnert-an-hungersnot-von-1933/a-80256766?maca=de-rss-de-all-1119-rdf",
+    "description": "Der 102-jährige Mychajlo Rudenko berichtet der DW, wie seiner Familie während des Holodomor 1932/33 alle Lebensmittel weggenommen wurden, wie Angehörige verhungerten und wie seine Mutter versuchte, ihre Kinder zu retten.",
+    "pubDate": "2026-12-19T14:21:00.000Z",
+    "source": "Deutsche Welle: DW.com Deutsch",
+    "category": "international",
     "_stale": true
   },
   {
@@ -3237,6 +4110,15 @@
     "_stale": true
   },
   {
+    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+    "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+    "description": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+    "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
+    "source": "WIRED",
+    "category": "ai-tech",
+    "_stale": true
+  },
+  {
     "title": "Our favorite Installer things of 2026",
     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
     "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ",
@@ -3252,951 +4134,6 @@
     "pubDate": "Sat, 19 Dec 2026 20:56:41 +0800",
     "source": "钛媒体：引领未来商业与生活新知",
     "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Trump aims to cement lax methane rules for oil and gas",
-    "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-    "description": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-    "pubDate": "Sat, 19 Dec 2026 12:15:32 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Your Phone Now Comes With a Feature to Cure Your Motion Sickness",
-    "link": "https://www.wired.com/story/your-phone-now-comes-with-a-feature-to-cure-your-motion-sickness/",
-    "description": "Start gaming, reading, and texting on the move while using these new features baked into Android and iOS.",
-    "pubDate": "Sat, 19 Dec 2026 12:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "USA verkaufen Israel Waffen im Milliarden-Wert",
-    "link": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf",
-    "description": "Eine demokratische US-Senatorin, die den Deal entschieden ablehnt, sieht das Parlament übergangen. Es sei \"unerlässlich\", dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhalte, erklärte sie.",
-    "pubDate": "2026-12-19T11:57:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "The beloved Intermarché Christmas advert featuring the vegetarian wolf is back",
-    "link": "https://www.france24.com/en/video/20261219-the-beloved-intermarch%C3%A9-christmas-advert-featuring-the-vegetarian-wolf-is-back",
-    "description": "Intermarché’s beloved vegetarian wolf returns in a heartwarming Christmas advert.",
-    "pubDate": "Sat, 19 Dec 2026 11:47:12 GMT",
-    "source": "France 24 - International breaking news, top stories and headlines",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "French protests: 70,000 officers deployed amid fears of violence",
-    "link": "https://www.france24.com/en/french-protests-70-000-officers-deployed-amid-fears-of-violence",
-    "description": "Carys Garland is live from Paris.",
-    "pubDate": "Sat, 19 Dec 2026 11:44:13 GMT",
-    "source": "France 24 - International breaking news, top stories and headlines",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "French parliament passes 2027 budget as no-confidence measures fail",
-    "link": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail",
-    "description": "France's parliament late Friday completed passage of the 2027 state budget, after four no-confidence motions from the far left failed to garner enough support. The minority government had used a special provision in the constitution to force through the budget without a vote, triggering the no-confi",
-    "pubDate": "Sat, 19 Dec 2026 11:42:40 GMT",
-    "source": "France 24 - International breaking news, top stories and headlines",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Best AT&T Plan (2026): From Value to Elite",
-    "link": "https://www.wired.com/story/best-atandt-plan/",
-    "description": "We explain all the options and highlight the best AT&T plans for different folks.",
-    "pubDate": "Sat, 19 Dec 2026 11:30:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Präsident Trump droht Südkorea mit US-Truppenabzug",
-    "link": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf",
-    "description": "In seinem Handelsstreit mit zahlreichen Ländern nimmt der US-Präsident jetzt Südkorea ins Visier. Vor Journalisten richtet Trump an den wichtigen Verbündeten markige Worte.",
-    "pubDate": "2026-12-19T11:11:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-    "link": "https://www.wired.com/story/best-sonos-deals-december-2026/",
-    "description": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-    "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-    "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-    "description": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-    "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-    "link": "https://www.tmtpost.com/8246373.html",
-    "description": "这条路没有捷径，却走得扎实、走得长远。",
-    "pubDate": "Sat, 19 Dec 2026 18:09:39 +0800",
-    "source": "钛媒体：引领未来商业与生活新知",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-    "link": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-    "description": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-    "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like",
-    "link": "https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like/",
-    "description": "I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.",
-    "pubDate": "Sat, 19 Dec 2026 10:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
-    "link": "https://www.tmtpost.com/8246462.html",
-    "description": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
-    "pubDate": "Sat, 19 Dec 2026 17:51:52 +0800",
-    "source": "钛媒体：引领未来商业与生活新知",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "在欧洲，亚马逊开始学习拼多多",
-    "link": "https://www.tmtpost.com/8246313.html",
-    "description": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
-    "pubDate": "Sat, 19 Dec 2026 17:45:55 +0800",
-    "source": "钛媒体：引领未来商业与生活新知",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "US-Soldat wegen Insiderwette vor Maduro-Sturz verurteilt",
-    "link": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-rdf",
-    "description": "Der Angehörige einer US-Spezialeinheit war selbst an dem Einsatz beteiligt, der zur Gefangennahme des venezolanischen Präsidenten führte. Er hatte zuvor vertrauliche Informationen erhalten.",
-    "pubDate": "2026-12-19T09:40:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
-    "link": "https://www.tmtpost.com/8245322.html",
-    "description": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
-    "pubDate": "Sat, 19 Dec 2026 17:23:08 +0800",
-    "source": "钛媒体：引领未来商业与生活新知",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "社保基金明年可投，REITs接得住多少长钱？",
-    "link": "https://www.tmtpost.com/8246457.html",
-    "description": "沪市REITs市值近1700亿元，流通盘仅占五成",
-    "pubDate": "Sat, 19 Dec 2026 17:20:15 +0800",
-    "source": "钛媒体：引领未来商业与生活新知",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "News kompakt: Pariser Stadtrat billigt extreme Parkgebühren",
-    "link": "https://www.dw.com/de/news-kompakt-pariser-stadtrat-billigt-extreme-parkgebühren/a-80265503?maca=de-rss-de-all-1119-rdf",
-    "description": "In Paris steigen die Parkgebühren für Besucher drastisch an. Ein US-Elitesoldat verdiente mit Wetten auf Maduros Sturz mehr als 400.000 Dollar und wurde nun wegen Betrugs schuldig gesprochen. Der DW-Nachrichtenüberblick.",
-    "pubDate": "2026-12-19T08:00:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-    "link": "https://www.qbitai.com/2026/12/517999.html",
-    "description": "",
-    "pubDate": "Sat, 19 Dec 2026 07:39:59 +0000",
-    "source": "量子位",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "US says thousands of Somali refugees could be deported",
-    "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-    "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-    "pubDate": "Sat, 19 Dec 2026 07:27:23 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
-    "link": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
-    "description": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。\n\n大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题",
-    "pubDate": "Sat, 19 Dec 2026 14:45:00 +0800",
-    "source": "雷峰网",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
-    "link": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
-    "description": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。\n继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓展至整车智能，地平线舱驾融合方案也正式迈入量产上车的新阶段，率先开启整车智能体时代。\n\n舱驾同芯开启“中央计算”时代，地",
-    "pubDate": "Sat, 19 Dec 2026 14:37:00 +0800",
-    "source": "雷峰网",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Vevor Coupon Codes & Discounts for January 2027",
-    "link": "https://www.wired.com/story/vevor-promo-code/",
-    "description": "Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.",
-    "pubDate": "Sat, 19 Dec 2026 06:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
-    "link": "https://www.wired.com/story/dazn-promo-code/",
-    "description": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
-    "pubDate": "Sat, 19 Dec 2026 06:00:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",
-    "link": "https://www.digitimes.com/news/a20261214PD235/foxconn-ion-cooling-quantum-computing-technology.html",
-    "description": "Foxconn has staked out a distinctive position in the quantum computing industry by choosing trapped-ion technology as its primary architectural path. According to Chun-Ta Lin, director of the Ion Trap Quantum Computing Laboratory (IonLab) at the Hon Hai Research Institute (HHRI), while superconducti",
-    "pubDate": "Sat, 19 Dec 2026 05:47:00 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Jüdischer Gemeindetag in Berlin: Sorge vor Antisemitismus wächst",
-    "link": "https://www.dw.com/de/jüdischer-gemeindetag-in-berlin-sorge-vor-antisemitismus-wächst/a-80262390?maca=de-rss-de-all-1119-rdf",
-    "description": "Der Jüdische Gemeindetag ist das größte Treffen der Jüdinnen und Juden in Deutschland. Viele von ihnen haben Erfahrungen mit Judenhass gemacht.",
-    "pubDate": "2026-12-19T05:14:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-    "description": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    "pubDate": "Sat, 19 Dec 2026 04:47:47 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
-    "link": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html",
-    "description": "Washington's latest export blocklist reaches into Taiwan's AI server trade. It names two companies whose executives were indicted in Taiwan this year in a case over Nvidia-based servers illegally shipped to China: an OTC-listed network equipment maker and the local arm of an Nvidia-backed cloud oper",
-    "pubDate": "Sat, 19 Dec 2026 03:25:09 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Cybersecurity leaders are not alright",
-    "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-    "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-    "pubDate": "Sat, 19 Dec 2026 02:45:00 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "US adds Taiwanese firms and Megaspeed's Indonesian arm to Entity List after Senate hearing",
-    "link": "https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html",
-    "description": "The US Commerce Department's Bureau of Industry and Security (BIS) has added 47 entities across 12 destinations to its Entity List, including three Japan-based companies and Megaspeed International's Indonesian unit, under a rule that took effect on December 18, 2026.",
-    "pubDate": "Sat, 19 Dec 2026 02:31:39 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
-    "link": "https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html",
-    "description": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。\n\n大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题",
-    "pubDate": "Sat, 19 Dec 2026 10:09:00 +0800",
-    "source": "雷峰网",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-    "description": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-    "pubDate": "Sat, 19 Dec 2026 01:58:10 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
-    "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
-    "description": "当 AI 有了眼睛和耳朵，一块屏幕也就不再是人与 AI 交流的必需品。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "Sat, 19 Dec 2026 01:49:53 +0000",
-    "source": "爱范儿",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "What Colossal didn’t say about its dire wolves",
-    "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-    "description": "The dire wolf story is coming apart.",
-    "pubDate": "Sat, 19 Dec 2026 01:10:18 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
-    "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
-    "description": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit.\nThe post The Post-Quantum Era Arrived Early. Is Your Silicon Ready? appeared first on EE Times.",
-    "pubDate": "Sat, 19 Dec 2026 01:00:00 +0000",
-    "source": "EE Times",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Tech Now",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-    "description": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-    "pubDate": "Sat, 19 Dec 2026 01:00:00 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
-    "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
-    "description": "把智商维持在够用的及格线之上，再把速度和价格卷到极致，也是接下来所有模型厂商都要硬啃的本分。\n#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "Sat, 19 Dec 2026 00:50:02 +0000",
-    "source": "爱范儿",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-    "link": "https://www.qbitai.com/2026/12/517993.html",
-    "description": "从预测结构到设计功能，生命科学迎来关键跃迁",
-    "pubDate": "Sat, 19 Dec 2026 00:48:24 +0000",
-    "source": "量子位",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-    "link": "https://www.qbitai.com/2026/12/517995.html",
-    "description": "未来数学论文的价值更多体现在叙事上",
-    "pubDate": "Sat, 19 Dec 2026 00:44:48 +0000",
-    "source": "量子位",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-    "link": "https://www.qbitai.com/2026/12/517989.html",
-    "description": "编程成本暴降30%",
-    "pubDate": "Sat, 19 Dec 2026 00:38:55 +0000",
-    "source": "量子位",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
-    "link": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
-    "description": "Washington's ambition to rebuild America's semiconductor manufacturing capabilities is increasingly moving beyond advanced logic chips toward another indispensable component of the modern technology ecosystem: memory.",
-    "pubDate": "Sat, 19 Dec 2026 00:22:13 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
-    "link": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
-    "description": "What if the next major efficiency breakthrough in artificial intelligence (AI) comes not from making models think faster, but from finding a cheaper way to store and retrieve their previous calculations?",
-    "pubDate": "Sat, 19 Dec 2026 00:22:02 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
-    "link": "https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html",
-    "description": "Huawei Technologies is reportedly aiming to ship more than 2 million AI chips in 2027, roughly double this year's volume, as tighter US export controls drive Chinese customers toward domestic alternatives to Nvidia.",
-    "pubDate": "Sat, 19 Dec 2026 00:21:52 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Samsung freezes pay for 600 executives as memory costs soar",
-    "link": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
-    "description": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, television, and home appliance businesses, even as its memory operations generate record earnings.",
-    "pubDate": "Sat, 19 Dec 2026 00:18:07 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Europe turns to electronic waste to challenge China's critical mineral dominance, but processing remains a bottleneck",
-    "link": "https://www.digitimes.com/news/a20261216VL216/europe-materials-industrial-manufacturing-recycling.html",
-    "description": "China's longstanding dominance over the critical raw materials underpinning the world's manufacturing ecosystems has exposed structural vulnerabilities across increasingly sophisticated industrial supply chains, compelling the European Union to explore alternative pathways toward material autonomy.",
-    "pubDate": "Sat, 19 Dec 2026 00:17:48 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
-    "link": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
-    "description": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND faces delays.",
-    "pubDate": "Sat, 19 Dec 2026 00:17:30 GMT",
-    "source": "DIGITIMES: News and Insight of the Global Supply Chain",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-    "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-    "description": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-    "pubDate": "Sat, 19 Dec 2026 00:16:22 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-    "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-    "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
-    "pubDate": "2026-12-18T23:47:42.000Z",
-    "source": "The Verge",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-    "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
-    "description": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
-    "pubDate": "Fri, 18 Dec 2026 23:41:56 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
-    "link": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
-    "description": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional ",
-    "pubDate": "Fri, 18 Dec 2026 23:39:30 +0000",
-    "source": "Semiconductor Engineering",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-    "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-    "description": "During recycling, the carbon dioxide gets captured into a mineral.",
-    "pubDate": "Fri, 18 Dec 2026 23:23:02 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
-    "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-    "description": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace",
-    "pubDate": "Fri, 18 Dec 2026 23:20:02 +0000",
-    "source": "Semiconductor Engineering",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "ChatGPT’s Skydive voice control is now on Windows",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-    "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
-    "pubDate": "2026-12-18T23:04:08.000Z",
-    "source": "The Verge",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-    "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-    "pubDate": "Fri, 18 Dec 2026 23:01:59 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "EVs could cost $2,900 less than gas cars – without tax credits",
-    "link": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
-    "description": "EVs could cost up to $2,900 less to buy than comparable gas-powered cars in a decade – and that’s without tax credits or rebates, according to a new study. That’s even before you factor in what you’d save on gas and maintenance.\nmore…",
-    "pubDate": "Fri, 18 Dec 2026 22:56:40 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-    "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-    "pubDate": "Fri, 18 Dec 2026 22:55:08 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
-    "link": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
-    "description": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address",
-    "pubDate": "Fri, 18 Dec 2026 22:53:25 +0000",
-    "source": "Semiconductor Engineering",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Munich District Court confirms infringement judgement against Innoscience in Infineon GaN patent case",
-    "link": "https://www.semiconductor-today.com/news_items/2026/dec/infineon-innoscience-181226.shtml",
-    "description": "The District Court Munich, Germany (Landgericht München I) has issued another judgement in a patent infringement case concerning gallium nitride (GaN) technology between Infineon Technologies AG of Munich, Germany and China-based Innoscience (Suzhou) Technology Holding Co Ltd (which manufactures GaN",
-    "pubDate": "Fri, 18 Dec 2026 22:39:55 GMT",
-    "source": "lSemiconductor Today News",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
-    "link": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
-    "description": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and di",
-    "pubDate": "Fri, 18 Dec 2026 22:37:50 +0000",
-    "source": "Semiconductor Engineering",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Santa gets a new Benz, big trucks get funded, and HD charging with Greenlane",
-    "link": "https://electrek.co/2026/12/18/santa-gets-a-new-benz-big-trucks-get-funded-and-hd-charging-with-greenlane/",
-    "description": "On today’s snow-capped episode of Quick Charge, we check out Santa’s new, 800 hp Mercedes-Benz, ZET Scale’s plans to put 2,500 new Tesla electric semi trucks on the road, and talk about how to charge them with Greenlane CEO Patrick MacDonald-King.\nmore…",
-    "pubDate": "Fri, 18 Dec 2026 22:37:35 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
-    "pubDate": "2026-12-18T22:37:33.000Z",
-    "source": "The Verge",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-    "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-    "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-    "pubDate": "Fri, 18 Dec 2026 22:30:13 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
-    "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
-    "description": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
-    "pubDate": "Fri, 18 Dec 2026 22:30:00 +0000",
-    "source": "WIRED",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
-    "link": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
-    "description": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware Trojans.” Abstract “Hardware Trojans (HTs) pose a significant threat to the security and trustworthiness of integrated circuits. Traditional HT detection techniq",
-    "pubDate": "Fri, 18 Dec 2026 22:04:56 +0000",
-    "source": "Semiconductor Engineering",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-    "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-    "description": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-    "pubDate": "Fri, 18 Dec 2026 21:59:31 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
-    "link": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
-    "description": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bo",
-    "pubDate": "Fri, 18 Dec 2026 21:49:00 +0000",
-    "source": "Semiconductor Engineering",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "BMW drops another gas car as its Neue Klasse EVs roll out",
-    "link": "https://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/",
-    "description": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered model now being phased out.\nmore…",
-    "pubDate": "Fri, 18 Dec 2026 21:41:20 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Connecticut just turned its lampposts into EV chargers",
-    "link": "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
-    "description": "Lampposts in nine Connecticut communities are now doing double duty as EV chargers.\nmore…",
-    "pubDate": "Fri, 18 Dec 2026 21:34:49 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-    "link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-    "description": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-    "pubDate": "Fri, 18 Dec 2026 21:06:44 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Spain Creates One Semiconductor Company Every Month",
-    "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
-    "description": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain.\nThe post Spain Creates One Semiconductor Company Every Month appeared first on EE Times.",
-    "pubDate": "Fri, 18 Dec 2026 21:00:00 +0000",
-    "source": "EE Times",
-    "category": "semiconductor",
-    "_stale": true
-  },
-  {
-    "title": "Japan’s Cherry Blossom Forecast 2027: A Sakura Season Guide",
-    "link": "https://www.nippon.com/en/articles/-/59113",
-    "description": "Japan's cherry blossoms are expected earlier than usual in 2027, with the first bloom nationwide forecast for Tokyo on March 19.",
-    "pubDate": "Sat, 19 Dec 2026 06:00:00 +0900",
-    "source": "nippon.com / en",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Weihnachtsmarkt-Attentat 2016 in Berlin: zehn Jahre Trauer",
-    "link": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf",
-    "description": "Tote: 13. Verletzte: 67. Tatwaffe: ein gestohlener Lastwagen. Ort: ein Weihnachtsmarkt. Täter: ein Islamist. Die Folgen des Anschlags auf dem Breitscheidplatz sind noch immer zu spüren.",
-    "pubDate": "2026-12-18T20:51:00.000Z",
-    "source": "Deutsche Welle: DW.com Deutsch",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "State Department takes systems offline amid cybersecurity investigation",
-    "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-    "description": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-    "pubDate": "Fri, 18 Dec 2026 20:48:59 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Podcast: Tesla’s strange week, Rivian expands R2, EV tax credit making comeback, and more",
-    "link": "https://electrek.co/2026/12/18/podcast-teslas-strange-week-rivian-expands-r2-ev-tax-credit-making-comeback-and-more/",
-    "description": "On the Electrek Podcast, we discuss the most popular news in the world of sustainable transport and energy. In this week’s episode, we’ll discuss Tesla’s strange week, Rivian expanding R2, EV tax credit making a comeback, and more.\n\n\n\n\n more…",
-    "pubDate": "Fri, 18 Dec 2026 20:45:07 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-    "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-    "description": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.\nThe post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report.",
-    "pubDate": "Fri, 18 Dec 2026 20:44:04 +0000",
-    "source": "The Robot Report",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-    "link": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
-    "description": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
-    "pubDate": "Fri, 18 Dec 2026 20:40:53 GMT",
-    "source": "France 24 - International breaking news, top stories and headlines",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "description": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-    "pubDate": "Fri, 18 Dec 2026 20:23:54 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "How tricky will it be to scrap the House of Lords?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-    "description": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
-    "pubDate": "Fri, 18 Dec 2026 20:08:53 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-    "description": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-    "pubDate": "Fri, 18 Dec 2026 20:06:49 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-    "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-    "description": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-    "pubDate": "Fri, 18 Dec 2026 20:06:01 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-    "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-    "pubDate": "Fri, 18 Dec 2026 19:57:35 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-    "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "pubDate": "Fri, 18 Dec 2026 19:55:02 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Serbia raises death toll from arms factory explosions to 16 people",
-    "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-    "description": "Searches continue as European experts assess whether evacuated residents can safely return home.",
-    "pubDate": "Fri, 18 Dec 2026 19:47:42 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Foxfire is the key to this wooden necklace's green glow",
-    "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-    "description": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-    "pubDate": "Fri, 18 Dec 2026 19:40:03 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-    "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-    "pubDate": "Fri, 18 Dec 2026 19:29:10 +0000",
-    "source": "TechCrunch",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
-    "link": "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/",
-    "description": "Rivian has put a rough date on the R2’s Canadian launch: mid-2027. Chief Software Officer Wassym Bensaid shared the timing on X today.\nWhat he didn’t share is a price. And with Canada charging a 25% tariff on US-built cars, that’s the number that matters most.\nmore…",
-    "pubDate": "Fri, 18 Dec 2026 19:28:59 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "The human cost of India’s growing coal industry",
-    "link": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
-    "description": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
-    "pubDate": "Fri, 18 Dec 2026 19:27:44 GMT",
-    "source": "France 24 - International breaking news, top stories and headlines",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-    "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-    "pubDate": "Fri, 18 Dec 2026 19:09:26 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-    "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-    "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo",
-    "pubDate": "2026-12-18T19:01:12.000Z",
-    "source": "The Verge",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
-    "link": "https://electrek.co/2026/12/18/velotric-summit-2-smart-e-bike/",
-    "description": "We’ve got Velotric e-bikes and EGO Power+ tools leading our Friday Green Deals this week, starting with the all-time lowest price on Velotric’s Summit 2 Mixed-Terrain Smart e-bike at $1,999, as well as the Discover 3 Comfort Commuter Smart e-bike at $1,949. Behind those are EGO’s 2026 21-inch Cordle",
-    "pubDate": "Fri, 18 Dec 2026 19:00:00 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-    "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-    "description": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-    "pubDate": "Fri, 18 Dec 2026 18:50:52 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-    "description": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-    "pubDate": "Fri, 18 Dec 2026 18:46:43 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
-    "description": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
-    "pubDate": "Fri, 18 Dec 2026 18:45:27 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Subaru’s next electric SUV looks ready to get dirty",
-    "link": "https://electrek.co/2026/12/18/subarus-next-electric-suv-looks-ready-to-get-dirty/",
-    "description": "Subaru is preparing to unveil a new electric SUV, and it looks like the brand isn’t leaving its outdoorsy roots behind.\nmore…",
-    "pubDate": "Fri, 18 Dec 2026 18:42:19 +0000",
-    "source": "Electrek",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-    "link": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-    "description": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-    "pubDate": "Fri, 18 Dec 2026 18:41:54 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-    "description": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-    "pubDate": "Fri, 18 Dec 2026 18:23:18 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "pubDate": "Fri, 18 Dec 2026 18:22:59 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "007 will return - James Bond game sequel revealed to be in the works",
-    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-    "description": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-    "pubDate": "Fri, 18 Dec 2026 18:08:57 GMT",
-    "source": "BBC News",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-    "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-    "description": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-    "pubDate": "Fri, 18 Dec 2026 17:59:32 +0000",
-    "source": "Ars Technica",
-    "category": "ai-tech",
-    "_stale": true
-  },
-  {
-    "title": "US farm bill passes Senate, heads to Trump for signature",
-    "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-    "description": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
-    "pubDate": "Fri, 18 Dec 2026 17:58:07 +0000",
-    "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "category": "international",
-    "_stale": true
-  },
-  {
-    "title": "Mitsubishi Chemical and Japan Steel Works develop 6-inch GaN substrates for power semiconductors",
-    "link": "https://www.semiconductor-today.com/news_items/2026/dec/mitsubishichemical-japansteel-181226.shtml",
-    "description": "Tokyo-based Mitsubishi Chemical Corp (MCC) and The Japan Steel Works Ltd (JSW) have developed low-dislocation-density 6-inch gallium nitride (GaN) single-crystal substrates for power semiconductors using low-pressure acidic ammonothermal technology...",
-    "pubDate": "Fri, 18 Dec 2026 17:54:49 GMT",
-    "source": "lSemiconductor Today News",
-    "category": "semiconductor",
     "_stale": true
   }
 ]
